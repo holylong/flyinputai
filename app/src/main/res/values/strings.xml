@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">飞语输入法</string>
+    <string name="ime_label">飞语输入法</string>
+    <string name="subtype_pinyin">拼音</string>
+    <string name="subtype_english">英文</string>
+
+    <string name="settings_title">设置</string>
+    <string name="history_title">历史输入</string>
+    <string name="about_title">关于</string>
+
+    <!-- keyboard keys -->
+    <string name="key_lang_toggle">中/英</string>
+    <string name="key_lang_zh">中</string>
+    <string name="key_lang_en">英</string>
+    <string name="keyboard_tools">键盘工具</string>
+    <string name="keyboard_emoji">表情</string>
+    <string name="keyboard_layout_short">%1$d键</string>
+    <string name="menu_switch_layout">切换到%1$s</string>
+    <string name="key_enter_newline">换行</string>
+    <string name="key_enter_search">搜索</string>
+    <string name="key_enter_send">发送</string>
+    <string name="key_enter_go">前往</string>
+    <string name="key_enter_done">完成</string>
+    <string name="key_enter_next">下一项</string>
+    <string name="key_enter_previous">上一项</string>
+
+    <!-- candidate bar -->
+    <string name="character_code" translatable="false">%1$s ▾</string>
+    <string name="character_picker">按拼音选字：%1$s</string>
+    <string name="character_all">全部</string>
+    <string name="character_close">收起</string>
+    <string name="candidate_label_assoc">联想</string>
+    <string name="candidate_label_recent">常用</string>
+    <string name="candidate_hint_loading">词典加载中…</string>
+    <string name="candidate_hint_error">词典加载失败</string>
+
+    <!-- keyboard menu -->
+    <string name="menu_history">历史记录</string>
+    <string name="menu_paste">粘贴</string>
+    <string name="menu_switch_ime">切换输入法</string>
+    <string name="menu_settings">输入法设置</string>
+    <string name="menu_about">关于飞语</string>
+    <string name="menu_hide">收起键盘</string>
+
+    <!-- main screen -->
+    <string name="main_tagline">本地词典 · 联想预测 · 历史检索 · 无联网</string>
+    <string name="main_status_enabled">输入法已启用</string>
+    <string name="main_status_disabled">输入法尚未启用</string>
+    <string name="main_status_selected">当前正在使用飞语输入法</string>
+    <string name="main_status_not_selected">当前使用其他输入法，点击「选择输入法」切换</string>
+    <string name="main_btn_enable">启用输入法</string>
+    <string name="main_btn_select">选择输入法</string>
+    <string name="main_btn_settings">系统设置</string>
+    <string name="main_test_label">试打</string>
+    <string name="main_test_hint">试打「你好」：九键按 64426，全键盘输入 nihao</string>
+    <string name="main_section_features">能力</string>
+    <string name="main_feature_pinyin">全拼 / 简拼混合输入，超过 36 万条本地字词</string>
+    <string name="main_feature_assoc">上下文联想：输入「手机」后自动推荐「号码」「支付」等</string>
+    <string name="main_feature_history">历史输入检索：中文或拼音均可搜索，一键回填</string>
+    <string name="main_feature_learn">个人学习：常用词自动前置，词间关联本地记忆</string>
+    <string name="main_feature_privacy">零网络权限：所有输入与学习数据仅保存在本机</string>
+    <string name="main_section_tools">管理</string>
+    <string name="main_history_title">历史输入</string>
+    <string name="main_history_desc">查询、复制或删除本机输入记录</string>
+    <string name="main_settings_title">输入法设置</string>
+    <string name="main_settings_desc">九键 / 全键盘、长辈版、按键反馈与联想</string>
+    <string name="main_about_title">关于与隐私</string>
+    <string name="main_about_desc">版本信息与数据说明</string>
+    <string name="main_dict_ready">本地词库就绪：%1$d 词条 · 加载耗时 %2$d ms</string>
+    <string name="main_dict_loading">本地词库加载中…</string>
+    <string name="main_dict_error">本地词库加载失败：%1$s</string>
+    <string name="main_guide">首次使用：启用输入法 → 选择「飞语输入法」→ 在下方试打</string>
+    <string name="main_guide_active">点右下方「中/英」切换语言，点工具栏「9键」或「26键」换布局。左右滑动候选栏翻页，点拼音或数字展开选字。</string>
+
+    <!-- settings -->
+    <string name="settings_section_input">输入</string>
+    <string name="settings_sound">按键音</string>
+    <string name="settings_sound_desc">按键时播放系统按键音</string>
+    <string name="settings_vibrate">按键震动</string>
+    <string name="settings_vibrate_desc">按键时触发轻微震动反馈</string>
+    <string name="settings_preview">按键预览</string>
+    <string name="settings_preview_desc">按下时放大显示字母</string>
+    <string name="settings_assoc">联想预测</string>
+    <string name="settings_assoc_desc">根据上一个词推荐下一个词</string>
+    <string name="settings_learning">个人学习</string>
+    <string name="settings_learning_desc">九键或全键盘输入相同按键时，优先显示上次选的词。仅在本机学习，无需开启历史记录。</string>
+    <string name="settings_autocaps">英文自动大写</string>
+    <string name="settings_autocaps_desc">句首自动切换大写字母</string>
+    <string name="settings_history">记录历史输入</string>
+    <string name="settings_history_desc">保存已上屏文字，供历史检索使用</string>
+    <string name="settings_section_display">外观</string>
+    <string name="settings_keyboard_size">键盘大小</string>
+    <string name="size_standard">标准版</string>
+    <string name="size_senior">长辈版</string>
+    <string name="settings_key_height">按键高度</string>
+    <string name="settings_key_height_desc">当前 %1$d dp</string>
+    <string name="settings_layout_pinyin">中文键盘布局</string>
+    <string name="settings_layout_9">9 键拼音</string>
+    <string name="settings_layout_26">26 键全拼</string>
+    <string name="settings_theme">键盘主题</string>
+    <string name="settings_theme_summary">%1$s · %2$s</string>
+    <string name="theme_classic">经典蓝</string>
+    <string name="theme_mint">薄荷绿</string>
+    <string name="theme_sakura">樱花粉</string>
+    <string name="theme_amber">琥珀橙</string>
+    <string name="theme_lilac">香芋紫</string>
+    <string name="theme_graphite">石墨灰</string>
+    <string name="theme_reset">恢复默认</string>
+    <string name="theme_colors">键盘配色</string>
+    <string name="theme_auto_save">点选即保存</string>
+    <string name="theme_more">预览与明暗模式 ›</string>
+    <string name="theme_preview">预览</string>
+    <string name="theme_preview_9">9 键</string>
+    <string name="theme_preview_26">26 键</string>
+    <string name="theme_preview_en">英文</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_section_data">数据</string>
+    <string name="settings_clear_history">清空历史与学习数据</string>
+    <string name="settings_clear_history_desc">删除全部历史记录、词频与联想模型</string>
+    <string name="settings_view_history">查看历史输入</string>
+    <string name="settings_clear_confirm">确定删除本机全部输入历史与学习数据？此操作不可撤销。</string>
+    <string name="settings_clear_done">已清空</string>
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_cancel">取消</string>
+
+    <!-- history -->
+    <string name="history_search_hint">搜索文字或拼音，例：hao / 你</string>
+    <string name="history_empty">暂无匹配的历史记录</string>
+    <string name="history_stats">共 %1$d 条记录</string>
+    <string name="history_meta">使用 %1$d 次 · %2$s · 拼音 %3$s</string>
+    <string name="history_action_copy">复制到剪贴板</string>
+    <string name="history_action_delete">删除此条</string>
+    <string name="history_copied">已复制</string>
+    <string name="history_deleted">已删除</string>
+    <string name="history_clear_all">清空</string>
+
+    <!-- about -->
+    <string name="about_version">版本 %1$s（build %2$d）</string>
+    <string name="about_privacy_title">隐私说明</string>
+    <string name="about_privacy_body">飞语输入法不申请网络权限，词库和输入数据均保存在本机。可在设置中分别关闭历史记录与个人学习，或清空历史与学习数据。系统标记的密码框、数字键盘和要求禁止个性化学习的输入框不会写入历史或学习模型。</string>
+    <string name="about_features_title">技术说明</string>
+    <string name="about_features_body">支持九键拼音、全拼与简拼、英文补全。最近选过、经常使用的字词优先，久不用会逐渐回到原来的位置。历史记录可用汉字或拼音搜索。</string>
+    <string name="about_license_title">词典来源与许可</string>
+    <string name="about_license_body">中文词库与联想采用 jieba、pypinyin 的字词数据和自编常用词。拼音由 pypinyin 离线生成并校订。英文补全采用 SCOWL 词表。</string>
+    <string name="about_show_notices">查看版权与许可全文</string>
+
+    <string name="back_arrow" translatable="false">‹</string>
+    <string name="back">返回</string>
+</resources>

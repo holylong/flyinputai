@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=FlyInput
+Name[zh_CN]=飞语输入法
+Comment=Offline Pinyin, nine-key and English typing window
+Comment[zh_CN]=离线拼音、九键和英文补全输入窗口
+Exec=/usr/bin/java -jar /usr/share/flyinput/flyinput.jar
+Icon=flyinput
+Terminal=false
+Categories=Utility;TextTools;
+Keywords=pinyin;keyboard;ibus;拼音;九键;

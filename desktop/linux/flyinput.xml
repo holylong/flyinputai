@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+  <name>org.freedesktop.IBus.FlyInput</name>
+  <description>FlyInput offline Chinese keyboard</description>
+  <exec>/usr/libexec/ibus-engine-flyinput</exec>
+  <version>@VERSION@</version>
+  <author>FlyInput</author>
+  <engines>
+    <engine>
+      <name>flyinput</name>
+      <longname>飞语输入法 (FlyInput)</longname>
+      <description>飞语离线拼音 · 全拼、简拼、九键</description>
+      <language>zh_CN</language>
+      <author>FlyInput</author>
+      <icon>/usr/share/icons/hicolor/scalable/apps/flyinput.svg</icon>
+      <layout>us</layout>
+      <rank>50</rank>
+      <symbol>飞语</symbol>
+      <icon_prop_key>InputMode</icon_prop_key>
+    </engine>
+  </engines>
+</component>

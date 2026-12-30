@@ -1,0 +1,13 @@
+The packaged dictionary notices are in dictionary-notices.txt.
+
+Kotlin standard library 2.2.0 and JetBrains Java Annotations 13.0
+Copyright JetBrains s.r.o. and contributors
+https://github.com/JetBrains/kotlin
+https://github.com/JetBrains/java-annotations
+
+Gson 2.11.0 and Error Prone annotations 2.27.0
+Copyright Google LLC and contributors
+https://github.com/google/gson
+https://github.com/google/error-prone
+
+These runtime dependencies are distributed under the Apache License, Version 2.0. See Apache-2.0.txt.
